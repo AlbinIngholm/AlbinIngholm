@@ -1,12 +1,9 @@
-# Hi! 🪴
-![Profile Banner](./banner.png)
-My name is **Albin Ingholm**
+![Albin Ingholm is up, line protocol is up. Network engineer.](./banner.png)
 
-- **Apprentice at Telenor, working with delivering network services to business customers**  
-- **I hold the CCNP Enterprise Certification, and I specialize in Cisco Catalyst SD-WAN**  
-- **In my free time, I enjoy playing the guitar, reading and training functional strength**   
-- **2x Norwegian Champion in RC Cars**  
+# Hi, I'm Albin 🪴
 
-### Contact: 📇
-You can contact me at albin.ingholm@gmail.com  
-****
+I'm an apprentice at Telenor, where I help deliver network services to business customers. I'm CCNP Enterprise certified and specialize in Cisco Catalyst SD-WAN.
+
+Outside work, I play the guitar, read and do functional strength training. I'm also a two-time Norwegian champion in RC cars. 🏎️
+
+📫 [albin.ingholm@gmail.com](mailto:albin.ingholm@gmail.com)
