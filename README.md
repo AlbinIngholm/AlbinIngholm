@@ -1,5 +1,5 @@
 # Hi! 🪴
-
+![Profile Banner](./banner.png)
 My name is **Albin Ingholm**
 
 - **Apprentice at Telenor, working with delivering network services to business customers**  
